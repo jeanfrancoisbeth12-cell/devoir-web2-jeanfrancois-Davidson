@@ -21,7 +21,17 @@ if($_SERVER['REQUEST_METHOD'] === 'POST') {
       header('Location: index.php');
       exit;
     }
+
+      if (isset($_POST['supprimer'])) {
+      $bibliotheque->supprimer($_POST['supprimer']);
+      header('Location: index.php');
+      exit;
+  }
+    
 }
+
+
+
 
 
 $livres = $bibliotheque->lister();
@@ -50,6 +60,9 @@ $livres = $bibliotheque->lister();
   <button type="submit">Ajouter</button>
 </form>
 
+
+
+
 <table>
 <table>
   <tr>
@@ -66,6 +79,16 @@ $livres = $bibliotheque->lister();
       <td><?= htmlspecialchars($livre->getAuteur()) ?></td>
       <td><?= htmlspecialchars($livre->getAnnee()) ?></td>
     </tr>
+
+<td>
+  <form method="post">
+    <input type="hidden" name="supprimer" value="<?= htmlspecialchars($livre->getId()) ?>">
+    <button type="submit">Supprimer</button>
+  </form>
+</td>
+
+
+
   <?php endforeach; ?>
 
 </table>

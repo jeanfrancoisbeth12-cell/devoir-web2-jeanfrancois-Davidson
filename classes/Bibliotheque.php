@@ -47,7 +47,23 @@ public function ajouter($titre, $auteur, $annee)
     file_put_contents($this->fichier, json_encode($donnees, JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE));
 }
 
+
+public function supprimer($id){
+
+    $contenu = file_get_contents($this->fichier);
+    $donnees = json_decode($contenu, true);
+
+    $restants = [];
+    foreach ($donnees as $livre) {
+        if ($livre['id'] != $id) {
+            $restants[] = $livre;
+        }
+    }
+file_put_contents($this->fichier, json_encode($restants, JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE));
 }
+
+}
+
 
 
 ?>

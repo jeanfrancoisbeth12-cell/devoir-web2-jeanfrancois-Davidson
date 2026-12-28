@@ -1,0 +1,64 @@
+[
+
+{
+
+    "id":1,
+    "titre":"Gouverneurs de la rosee",
+    "auteur":"Jacques Roumain",
+    "annee":1944
+},
+
+
+{
+
+    "id":2,
+    "titre":"Lepetit Prince",
+    "auteur":"Antoine de Saint-Exupery",
+    "annee":1943
+},
+
+
+
+
+{
+
+    "id":3,
+    "titre":"Les Miserables",
+    "auteur":"Victor Hugo",
+    "annee":1862
+},
+
+
+
+{
+
+    "id":4,
+    "titre":"L'Etranger",
+    "auteur":"Albert Camus",
+    "annee":1942
+},
+
+
+
+
+{
+
+    "id":5,
+    "titre":"Une Si longue lettre",
+    "auteur":"Mariama Ba",
+    "annee":1979
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+]

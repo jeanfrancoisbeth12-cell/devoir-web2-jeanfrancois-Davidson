@@ -10,7 +10,7 @@ private  $auteur;
 private  $annee;
 
 
-public function __construct($id , $titre ,$auteur, $annee)
+public function __construct( $id ,  $titre,  $auteur,  $annee)
 {
 $this->id=$id;
 

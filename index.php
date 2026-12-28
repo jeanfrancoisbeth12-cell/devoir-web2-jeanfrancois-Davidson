@@ -34,7 +34,6 @@ $livres = $bibliotheque->lister();
     <th>Titre</th>
     <th>Auteur</th>
     <th>Annee </th>
-    
   </tr>
 
     <?php foreach ($livres as $livre): ?>
@@ -45,7 +44,6 @@ $livres = $bibliotheque->lister();
       <td><?= htmlspecialchars($livre->getAnnee()) ?></td>
     </tr>
   <?php endforeach; ?>
-
 
 </table>
 </form>

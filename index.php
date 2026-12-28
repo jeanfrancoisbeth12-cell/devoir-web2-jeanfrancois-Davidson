@@ -5,7 +5,43 @@ require_once __DIR__ . '/classes/Bibliotheque.php';
 $bibliotheque = new Bibliotheque(__DIR__ . '/data/livres.json');
 
 $livres = $bibliotheque->lister();
+?>
 
-  print_r($livres);
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bibliotheque</title>
+  <link rel="stylesheet"href="css/style.css">
+</head>
+<body>
+  
+
+<h1> Biblioteque </h1>
+
+<table>
+  <tr>
+    <th>Id</th>
+    <th>Titre</th>
+    <th>Auteur</th>
+    <th>Annee </th>
+    
+  </tr>
+
+    <?php foreach ($livres as $livre): ?>
+    <tr>
+      <td><?= htmlspecialchars($livre->getId()) ?></td>
+      <td><?= htmlspecialchars($livre->getTitre()) ?></td>
+      <td><?= htmlspecialchars($livre->getAuteur()) ?></td>
+      <td><?= htmlspecialchars($livre->getAnnee()) ?></td>
+    </tr>
+  <?php endforeach; ?>
+
+
+</table>
+  
+</body>
+</html>
 
 

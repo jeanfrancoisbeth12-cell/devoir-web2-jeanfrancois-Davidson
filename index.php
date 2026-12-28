@@ -18,8 +18,16 @@ $livres = $bibliotheque->lister();
 <body>
   
 
-<h1> Biblioteque </h1>
+<h1>Bibliothèque</h1>
 
+<form method="post">
+  <input type="text" name="titre" placeholder="Titre">
+  <input type="text" name="auteur" placeholder="Auteur">
+  <input type="text" name="annee" placeholder="Année">
+  <button type="submit">Ajouter</button>
+</form>
+
+<table>
 <table>
   <tr>
     <th>Id</th>
@@ -40,6 +48,7 @@ $livres = $bibliotheque->lister();
 
 
 </table>
+</form>
   
 </body>
 </html>

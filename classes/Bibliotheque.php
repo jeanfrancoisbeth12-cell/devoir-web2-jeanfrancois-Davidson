@@ -30,6 +30,23 @@ return $livres;
 
 }
 
+public function ajouter($titre, $auteur, $annee)
+{
+    $contenu = file_get_contents($this->fichier);
+    $donnees = json_decode($contenu, true);
+
+    $id = max(array_column($donnees, 'id')) + 1;
+
+    $donnees[] = [
+        'id' => $id,
+        'titre' => $titre,
+        'auteur' => $auteur,
+        'annee' => (int) $annee,
+    ];
+
+    file_put_contents($this->fichier, json_encode($donnees, JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE));
+}
+
 }
 
 
